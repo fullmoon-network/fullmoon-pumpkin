@@ -24,6 +24,10 @@ cargo build --release --bin pumpkin
 RUSTFLAGS="-C target-cpu=neoverse-n1" cargo build --release --target aarch64-unknown-linux-gnu --bin pumpkin
 ```
 
+## Running Bukkit / Spigot / Paper Plugins
+To run existing Java `.jar` plugins (such as WorldEdit, CoreProtect, or Vault) on this server, pair it with our companion bridge fork:
+- **[fullmoon-network/fullmoon-patchbukkit](https://github.com/fullmoon-network/fullmoon-patchbukkit)**
+
 ## License & Attribution
 This repository is a derivative work of [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) and is licensed under the **GNU General Public License v3.0 (GPL-3.0)** (see `LICENSE`).
 The `pumpkin-plugin-api`, `pumpkin-plugin-wit`, and `pumpkin-utils` crates retain their upstream dual MIT / Apache-2.0 licenses.

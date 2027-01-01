@@ -1,3 +1,8 @@
+<!-- Fullmoon Pumpkin Fork Notice -->
+> **Fullmoon Pumpkin** — A performance-tuned production fork of [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) by Fullmoon Network (ARM64 Neoverse-N1 tick-loop optimizations, `mimalloc`, and extended WIT `v0.2` events).
+> - **Optimization & Build Guide**: See [README-FULLMOON.md](./README-FULLMOON.md)
+> - **Bukkit / Spigot / Paper Plugin Support**: Pair this engine with [fullmoon-network/fullmoon-patchbukkit](https://github.com/fullmoon-network/fullmoon-patchbukkit) to run existing Java `.jar` plugins on Pumpkin.
+
 <div align="center">
 
 # Pumpkin
@@ -127,3 +132,10 @@ If you want to fund me and help the project, check out the [Donation Page](https
 * **Pumpkin Server**: Licensed under the [GNU General Public License v3.0 (GPLv3)](LICENSE).
 * **Plugin API (`pumpkin-plugin-api` & `pumpkin-plugin-wit`)**: Dual-licensed under [MIT](crates/pumpkin-plugin-api/LICENSE-MIT) OR [Apache-2.0](crates/pumpkin-plugin-api/LICENSE-APACHE) for maximum flexibility when writing plugins.
 * **Third-Party Assets & Data**: Bedrock mappings, protocol conversion data, and Minecraft assets are subject to their respective licenses and attribution terms. See [assets/NOTICE.md](assets/NOTICE.md) for full details.
+
+---
+
+## Upstream Credit & Acknowledgements
+
+This repository is a fork of **[Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin)**.
+Full credit for the core Rust Minecraft server architecture, protocol implementation, world engine, and plugin runtime belongs to the original **Pumpkin-MC** maintainers and contributors. Our fork builds gratefully on top of their work with production performance optimizations and extended WIT bindings.
